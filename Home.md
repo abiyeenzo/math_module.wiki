@@ -20,7 +20,7 @@ v1.0.0 - Initial Release
 v1.1.0 - Feature Update
 
     Planned: Add advanced trigonometric functions and integrate statistical functions (mean, median, mode).
-    Expected Release: February 2025
+    Expected Release: August 2025
 
 Current Status
 
