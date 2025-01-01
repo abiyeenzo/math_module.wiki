@@ -45,11 +45,11 @@ Installation (via PyPI)
 pip install math_module
 
 Installation (from Source)
-
+```bash
 git clone https://github.com/abiyeenzo/math_module.git
 cd math_module
 python setup.py install
-
+```
 Documentation
 
     The full documentation of the math_module can be found in the docs/ folder.
